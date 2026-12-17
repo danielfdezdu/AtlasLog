@@ -2,8 +2,6 @@
 
 **Tu centro personal para registrar, organizar y seguir el progreso de todo el entretenimiento que consumes en un solo lugar.**
 
-</div>
-
 ---
 
 ## ✨ Características principales
