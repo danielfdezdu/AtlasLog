@@ -19,7 +19,7 @@
 
 | Inicio y seguimiento | Identidad de marca |
 | :---: | :---: |
-| *Captura de la pantalla principal con "En Progreso", "Mis Listas Rápidas" y "Actividad Reciente"* | 
+| *Captura de la pantalla principal con "En Progreso", "Mis Listas Rápidas" y "Actividad Reciente"* | Logotipo |
 ![Logo](https://files.catbox.moe/8c1i33.png) |
 
 ---
