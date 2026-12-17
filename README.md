@@ -16,7 +16,7 @@
 
 | Inicio y seguimiento | Logotipo |
 | :---: | :---: |
-| ![Logo](https://user77102.na.imgto.link/public/20261217/4bdb57dabede23733e3f426a-68348.avif) | ![Logo](https://files.catbox.moe/xj99b5.jpg) |
+| ![Logo](https://user77102.na.imgto.link/public/20261217/4bdb57dabede23733e3f426a-68348.avif) | ![Logo](https://user77102.na.imgto.link/public/20261217/8909b95cdeef86c3e189c9f0-68350.avif) |
 
 | Mapa conceptual |
 | :---: |
