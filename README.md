@@ -17,7 +17,7 @@
 
 | Página principal | Iconografía |
 | :---: | :---: |
-| ![Logo](https://user77102.na.imgto.link/public/20261217/a195e9105237bbd74ae9b91b-68384.avif) | ![68391.jpg](https://files.catbox.moe/7spstf.jpg) |
+| ![Logo](https://user77102.na.imgto.link/public/20261217/a195e9105237bbd74ae9b91b-68384.avif) | ![68391.jpg](https://user77102.na.imgto.link/public/20261217/0143e1b10c63bdd574b59025-68426.png) |
 
 | Manual de identidad visual|
 | :---: |
