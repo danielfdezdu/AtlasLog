@@ -9,7 +9,6 @@
 * **Seguimiento multi-categoría:** Registra y controla tu progreso en **Juegos**, **Anime**, **Manga**, **Películas**, **Series** y **Libros** desde una misma interfaz.
 * **Progreso detallado por medio:** Visualiza avances específicos según el formato (horas y porcentaje completado, episodios, capítulos, volúmenes o páginas).
 * **Inicio y actividad reciente:** Accede de un vistazo a lo que tienes **En Progreso**, consulta tus **Listas Rápidas** con contadores por categoría, revisa tu **Actividad Reciente** con valoraciones y sigue los **Próximos Estrenos**.
-* **Navegación clara:** Muévete fácilmente entre **Inicio**, **Mis Listas**, **Explorar**, **Estadísticas** y **Perfil**, con filtros rápidos y búsqueda instantánea.
 
 ---
 
