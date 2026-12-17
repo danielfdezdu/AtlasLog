@@ -12,7 +12,7 @@
 
 ---
 
-## 📱 Vista previa
+## 📱 Identidad de la aplicación
 
 | Página principal | Logotipo |
 | :---: | :---: |
