@@ -1,9 +1,4 @@
-
-<div align="center">
-
-<img src="https://files.catbox.moe/0vcdng.jpg" alt="AtlasLog Logo" width="120" />
-
-# AtlasLog
+<img src="https://files.catbox.moe/0vcdng.jpg" alt="AtlasLog Logo" width="120" />
 
 **Tu centro personal para registrar, organizar y seguir el progreso de todo el entretenimiento que consumes en un solo lugar.**
 
