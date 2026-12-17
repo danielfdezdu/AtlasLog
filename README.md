@@ -6,9 +6,9 @@
 
 ## 💡 Key Features
 
-* **Multi-category tracking:** Log and monitor your progress across **Games**, **Anime**, **Manga**, **Movies**, **TV Shows** and **Books** from a single interface..
-* **Progreso detallado por medio:** Visualiza avances específicos según el formato (horas y porcentaje completado, episodios, capítulos, volúmenes o páginas).
-* **Inicio y actividad reciente:** Accede de un vistazo a lo que tienes **En Progreso**, consulta tus **Listas Rápidas** con contadores por categoría, revisa tu **Actividad Reciente** con valoraciones y sigue los **Próximos Estrenos**.
+* **Multi-category tracking:** Log and monitor your progress across **Games**, **Anime**, **Manga**, **Movies**, **TV Shows** and **Books** from a single interface.
+* **Detailed progress by medium:** View format-specific progress (hours and completion percentage, episodes, chapters, volumes, or pages).
+* **Home and recent activity:** See what you currently have **In Progress** at a glance, check your **Quick Lists** with per-category counters, review your **Recent Activity** with ratings, and follow **Upcoming Releases.**.
 
 ---
 
