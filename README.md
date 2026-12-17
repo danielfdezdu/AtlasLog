@@ -1,4 +1,5 @@
 ![Logo](https://user77102.na.imgto.link/public/20261217/4ccdefb1f79a35b2f5d2b74f-68452.png)
+<script type='text/javascript' src='https://storage.ko-fi.com/cdn/widget/Widget_2.js'></script><script type='text/javascript'>kofiwidget2.init('Buy me a coffe', '#d3644b', 'Q0B32CM673');kofiwidget2.draw();</script>
 
 **Your personal hub to log, organize, and track the progress of all the entertainment you consume in one single place.**
 
