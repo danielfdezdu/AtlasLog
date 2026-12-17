@@ -1,9 +1,5 @@
 ![Logo](https://user77102.na.imgto.link/public/20261217/4ccdefb1f79a35b2f5d2b74f-68452.png)
 
-<p align="center">
-  <a href='https://ko-fi.com/Q0B32CM673' target='_blank'><img height='60' style='border:0px;height:60px;' src='https://storage.ko-fi.com/cdn/kofi3.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
-</p>
-
 **Your personal hub to log, organize, and track the progress of all the entertainment you consume in one single place.**
 
 ---
@@ -40,3 +36,7 @@ Project in active development. Core views, list management, and the statistics a
 
 * **GitHub:** https://github.com/danielfdezdu
 * **LinkedIn:** https://www.linkedin.com/in/danielfdezdu/
+
+<p align="center">
+  <a href='https://ko-fi.com/Q0B32CM673' target='_blank'><img height='60' style='border:0px;height:60px;' src='https://storage.ko-fi.com/cdn/kofi3.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
+</p>
