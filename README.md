@@ -1,5 +1,7 @@
 ![Logo](https://user77102.na.imgto.link/public/20261217/4ccdefb1f79a35b2f5d2b74f-68452.png)
 <a href='https://ko-fi.com/Q0B32CM673' target='_blank'><img height='36' style='border:0px;height:60px;' src='https://storage.ko-fi.com/cdn/kofi3.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
+<img width="980" height="198" alt="image" src="https://github.com/user-attachments/assets/d0b978a7-7d42-45bf-835d-2dd1cb311b5b" />
+
 
 **Your personal hub to log, organize, and track the progress of all the entertainment you consume in one single place.**
 
