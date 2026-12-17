@@ -14,7 +14,7 @@
 
 ## 📱 Identidad de la aplicación
 
-| Página principal | Logotipo |
+| Página principal | Iconografía |
 | :---: | :---: |
 | ![Logo](https://user77102.na.imgto.link/public/20261217/a195e9105237bbd74ae9b91b-68384.avif) | ![68391.jpg](https://files.catbox.moe/7spstf.jpg) |
 
