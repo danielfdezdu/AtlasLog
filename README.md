@@ -1,4 +1,4 @@
-![Logo](https://files.catbox.moe/yes42f.jpg)
+![Logo](https://user77102.na.imgto.link/public/20261217/f121770f298c6b62155a34b9-68404.avif)
 
 **Tu centro personal para registrar, organizar y seguir el progreso de todo el entretenimiento que consumes en un solo lugar.**
 
