@@ -1,5 +1,5 @@
 
-![Logo](https://user77102.na.imgto.link/public/20261216/9a38f1f3b4c4b08f057263fb-68279.avif)
+![Logo](https://files.catbox.moe/0vcdng.jpg)
 
 
 ## 📑 Descripción del Repositorio
