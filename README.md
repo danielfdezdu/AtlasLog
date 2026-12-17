@@ -1,37 +1,36 @@
 ![Logo](https://user77102.na.imgto.link/public/20261217/4ccdefb1f79a35b2f5d2b74f-68452.png)
 
-**Tu centro personal para registrar, organizar y seguir el progreso de todo el entretenimiento que consumes en un solo lugar.**
+**Your personal hub to log, organize, and track the progress of all the entertainment you consume in one single place.**
 
 ---
 
-## 💡 Características principales
- Características principales
+## 💡 Key Features
 
-* **Seguimiento multi-categoría:** Registra y controla tu progreso en **Juegos**, **Anime**, **Manga**, **Películas**, **Series** y **Libros** desde una misma interfaz.
+* **Multi-category tracking:** Log and monitor your progress across **Games**, **Anime**, **Manga**, **Movies**, **TV Shows** and **Books** from a single interface..
 * **Progreso detallado por medio:** Visualiza avances específicos según el formato (horas y porcentaje completado, episodios, capítulos, volúmenes o páginas).
 * **Inicio y actividad reciente:** Accede de un vistazo a lo que tienes **En Progreso**, consulta tus **Listas Rápidas** con contadores por categoría, revisa tu **Actividad Reciente** con valoraciones y sigue los **Próximos Estrenos**.
 
 ---
 
-## 📱 Identidad de la aplicación
+## 📱 App Identity
 
-| Página principal | Iconografía |
+| Home Screen | Iconography |
 | :---: | :---: |
 | ![Logo](https://user77102.na.imgto.link/public/20261217/a195e9105237bbd74ae9b91b-68384.avif) | ![68391.jpg](https://user77102.na.imgto.link/public/20261217/0143e1b10c63bdd574b59025-68426.png) |
 
-| Manual de identidad visual|
+| Visual Identity Manual|
 | :---: |
 | ![Logo](https://user77102.na.imgto.link/public/20261217/ea941889216e748d788136fd-68445.avif) |
 
 ---
 
-## 🗺️ Estado del proyecto
+## 🗺️ Project Status
 
-Proyecto en desarrollo activo. Se están construyendo y refinando las vistas principales, la gestión de listas y el apartado de estadísticas y exploración.
+Project in active development. Core views, list management, and the statistics and discovery sections are currently being built and refined.
 
 ---
 
-## 👨‍💻 Autor
+## 👨‍💻 Author
 
 **Daniel Fernández Durán**
 
