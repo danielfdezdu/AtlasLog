@@ -1,8 +1,5 @@
 
-![Logo](https://files.catbox.moe/0vcdng.jpg)
-
-![Logo](https://files.catbox.moe/q33nih.png) Hola
-
+![Logo](https://files.catbox.moe/0vcdng.jpg)
 
 ## 👨‍💻 Autor
 
