@@ -35,9 +35,3 @@ Proyecto en desarrollo activo. Se están construyendo y refinando las vistas pri
 
 * **GitHub:** https://github.com/danielfdezdu
 * **LinkedIn:** https://www.linkedin.com/in/danielfdezdu/
-
----
-
-## 📄 Licencia
-
-Este proyecto se distribuye bajo la licencia que definas en el repositorio (por ejemplo, **MIT**). Añade un archivo `LICENSE` si deseas especificar los términos de uso.
