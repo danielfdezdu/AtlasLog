@@ -22,6 +22,8 @@
 | :---: |
 | ![Logo](https://files.catbox.moe/o0rl0j.jpg) |
 
+https://user77102.na.imgto.link/public/20261217/810672b754d68e2765b24c9c-68395.gif
+
 ---
 
 ## 🗺️ Estado del proyecto
