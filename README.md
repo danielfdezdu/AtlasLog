@@ -4,7 +4,8 @@
 
 ---
 
-## ✨ Características principales
+## <img src="https://files.catbox.moe/7spstf.jpg" alt="Logo AtlasLog" height="24" /> Características principales
+ Características principales
 
 * **Seguimiento multi-categoría:** Registra y controla tu progreso en **Juegos**, **Anime**, **Manga**, **Películas**, **Series** y **Libros** desde una misma interfaz.
 * **Progreso detallado por medio:** Visualiza avances específicos según el formato (horas y porcentaje completado, episodios, capítulos, volúmenes o páginas).
