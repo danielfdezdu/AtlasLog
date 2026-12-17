@@ -16,7 +16,7 @@
 
 | Inicio y seguimiento | Identidad de marca |
 | :---: | :---: |
-| ![Logo](https://files.catbox.moe/a7cjdh.jpg) | ![Logo](https://files.catbox.moe/vog4k5.jpg) |
+| ![Logo](https://files.catbox.moe/a7cjdh.jpg) | ![Logo](https://files.catbox.moe/xj99b5.jpg) |
 
 ![Logo](https://files.catbox.moe/17f27h.jpg)
 
