@@ -21,7 +21,7 @@
 
 | Manual de identidad visual|
 | :---: |
-| ![Logo](https://user77102.na.imgto.link/public/20261217/dffc2a1934f1b4d5ed22d0e5-68423.avif) |
+| ![Logo](https://files.catbox.moe/su1sj7.png) |
 
 ---
 
