@@ -18,7 +18,7 @@
 | :---: | :---: |
 | ![Logo](https://files.catbox.moe/a7cjdh.jpg) | ![Logo](https://files.catbox.moe/8c1i33.png) |
 
-![Logo](https://files.catbox.moe/url5xy.jpg)
+![Logo](https://files.catbox.moe/17f27h.jpg)
 
 ---
 
