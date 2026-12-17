@@ -1,4 +1,4 @@
-<img src="https://files.catbox.moe/0vcdng.jpg" alt="AtlasLog Logo" width="120" />
+![Logo](https://files.catbox.moe/0vcdng.jpg)
 
 **Tu centro personal para registrar, organizar y seguir el progreso de todo el entretenimiento que consumes en un solo lugar.**
 
