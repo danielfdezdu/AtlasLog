@@ -1,8 +1,7 @@
 ![Logo](https://user77102.na.imgto.link/public/20261217/4ccdefb1f79a35b2f5d2b74f-68452.png)
 
-<p align="center">
 **Your personal hub to log, organize, and track the progress of all the entertainment you consume in one single place.**
-</p>
+
 ---
 
 ## 💡 Key Features
