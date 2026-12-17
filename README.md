@@ -16,7 +16,7 @@
 
 | Página principal | Logotipo |
 | :---: | :---: |
-| ![Logo](https://user77102.na.imgto.link/public/20261217/a195e9105237bbd74ae9b91b-68384.avif) | ![Logo](https://user77102.na.imgto.link/public/20261217/b1e8978537ad565e64840d02-68350.avif) |
+| ![Logo](https://user77102.na.imgto.link/public/20261217/a195e9105237bbd74ae9b91b-68384.avif) | ![Logo](https://user77102.na.imgto.link/public/20261217/c9977e57b1863c71893c0f20-68386.avif) |
 
 | Manual de identidad visual|
 | :---: |
