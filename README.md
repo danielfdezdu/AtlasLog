@@ -1,6 +1,9 @@
 
 ![Logo](https://files.catbox.moe/0vcdng.jpg)
 
+![Logo](https://files.catbox.moe/q33nih.png)
+
+
 ## 👨‍💻 Autor
 
 Daniel Fernández Durán
